@@ -1,42 +1,57 @@
 <h2 align="center">Hi, I'm Mouad NAJOUI</h2>
-<h1 align="center">Senior Electronics Engineer | Automotive Architect EE | Hardware/Software integration | PCBA manufacturing | LabVIEW | Python | Embedded C</h1>
+<h3 align="center">Embedded Software Engineer — Embedded Linux · RTOS · C/C++</h3>
+<p align="center">7 years building and debugging firmware for safety-critical automotive systems.<br/>Now building for autonomous and UAV platforms.</p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/mouad-najoui/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:mr.najouimouad@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
 
 ---
 
-### 🚀 About Me
-- 💼 **Senior Electronics Engineer** with 7 years of experience in the automotive industry.
-- 🏎️ Specialized in **E/E Architecture**, PCBA manufacturing, and automotive hardware/software integration.
-- 🌐 Proven track record leading multi-disciplinary, cross-functional engineering teams across Morocco, Brazil, and China.
-- 🎓 **Master’s Degree in Embedded Systems Engineering**.
+### About
+
+- **Embedded software engineer**, 7 years in automotive electronics — ECU firmware at OEM level with Stellantis, hardware test and validation at Tier 1 with Lear Corporation.
+- I write **C/C++ against real silicon** and debug it with Trace32/JTAG, GDB, an oscilloscope and a logic analyzer.
+- **ISO 26262 ASIL B** discipline — I build systems that degrade predictably instead of failing silently.
+- **Master's in Embedded Systems Engineering.** Thesis on connected-vehicle cyberattacks; PSA Certified (Arm) in secure boot and root of trust.
+- Currently building a **UAV avionics stack in the open** — sensors, actuators, and the bench that tries to break them. See below.
+
 ---
 
-### 🛠️ Languages & Tools
+### Stack
+
+- **Languages** — Embedded C · C++17 · Python · Rust
+- **Embedded Linux** — Yocto / Buildroot · device tree · kernel & userspace drivers · POSIX threads · IPC · cross-compilation
+- **RTOS & firmware** — Zephyr · FreeRTOS · bare-metal · interrupts & DMA · bootloaders · secure boot
+- **Hardware** — ARM Cortex-M (STM32, NXP S32K) · Raspberry Pi CM4 · FPGA
+- **Protocols** — CAN / CAN-FD · LIN · FlexRay · Automotive Ethernet · I²C · SPI · UART · MAVLink
+- **Debug & validation** — Trace32/JTAG · SWD · GDB · oscilloscope · logic analyzer · CANoe / CANalyzer · HIL · fault injection
+- **Standards & architecture** — ISO 26262 (ASIL B) · ASPICE · V-Model · AUTOSAR (MCAL, RTE, SW-C)
 
 <p align="left">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="Go" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matlab/matlab-original.svg" alt="MATLAB" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rust/rust-original.svg" alt="Rust" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cmake/cmake-original.svg" alt="CMake" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="40" height="40"/>
 </p>
 
-- **Programming & Design:** Embedded C, C++, Python, Go, MATLAB/Simulink/Stateflow, STM32 Bare-Metal.
-- **Automotive Protocols:** CAN, Ethernet, FlexRay, LIN, A2B.
-- **Software & CAD Tools:** AUTOSAR, Siemens NX (Capital Logic), CANalyzer, CAM350, ENOVIA PLM.
-- **Manufacturing & Quality Standards:** ISO 26262, IATF 16949, VDA 6.3, ASPICE, CMMI, Lean Manufacturing, TPM.
+---
+
+### Certifications
+
+- **PSA Certified Security Fundamentals** — Arm, 2022
+- **S32 Design Studio, MCUXpresso & S32K** — NXP Semiconductors, 2023
+- **Embedded Systems Essentials with Arm** — Arm Education (edX), 2023
+- **AUTOSAR Architecture Fundamentals** — MCAL, RTE, SW-C
+- **Embedded Systems Bare-Metal Programming** — ARM Cortex-M4 / STM32
 
 ---
 
-### 📜 Professional Certifications
-- **AUTOSAR Architecture Fundamentals** (MCAL, RTE, SW-C / Stellantis project application)
-- **Embedded Systems Bare-Metal Programming** (ARM Cortex-M4 STM32)
-- **Embedded Systems Software & Development Environments**
-- **LabVIEW Data Acquisition & Hardware Interfacing**
-- **Project Management Professional Certification** (Agile/Scrum & Waterfall)
+### Contact
 
----
-
-### 📫 Connect with Me
-- **Email:** [mr.najouimouad@gmail.com](mailto:mr.najouimouad@gmail.com)
-- **LinkedIn:** [linkedin.com/in/mouad-najoui](https://www.linkedin.com/in/mouad-najoui/)
+- **Email** — [mr.najouimouad@gmail.com](mailto:mr.najouimouad@gmail.com)
+- **LinkedIn** — [linkedin.com/in/mouad-najoui](https://www.linkedin.com/in/mouad-najoui/)
